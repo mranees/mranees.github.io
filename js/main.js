@@ -116,12 +116,12 @@ ScrollReveal({
 });
 ScrollReveal().reveal('.heading', {origin: 'top'});
 ScrollReveal().reveal('.skills-container,.home-content, .about-img', {scale: 0.1, origin: 'left'});
-ScrollReveal().reveal('.about-content h3, .contact h3, .contact form, .portfolio-container', {origin: 'right', opacity: 0});
-ScrollReveal().reveal('.home-img, .about-content p, .about-content a', {opacity: 0, origin: 'bottom'});
+ScrollReveal().reveal('.about-content h3, .contact h3, .contact form, .portfolio-container, .btn', {origin: 'right', opacity: 0});
+ScrollReveal().reveal('.home-img, .about-content p, .about-content a, .about-contact, .about-contact span, .about-contact span i, .about-contact span', {opacity: 0, origin: 'bottom'});
 
 // animated text
 const typed = new Typed('.multiple-text', {
-  strings: ['Fullstack Developer','Frontend Developer','Backend Developer',],
+  strings: ['Laravel', 'Livewire', 'VueJS', 'TypeScript', 'TailwindCSS'],
   typeSpeed: 100,
   backSpeed: 100,
   backDelay: 1000,
